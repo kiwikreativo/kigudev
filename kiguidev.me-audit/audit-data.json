@@ -1,0 +1,165 @@
+{
+  "summary": {
+    "health_score": 72,
+    "business_type": "Freelance web designer and developer, Costa Rica, seeking US clients",
+    "top_findings": [
+      "24 impressions, 5 from the US, 0 clicks in three months",
+      "Few links or outside mentions",
+      "Case studies show no results",
+      "Testimonials waiting for client approval"
+    ],
+    "quick_wins": [
+      "Deploy the finished fixes",
+      "Get testimonials approved",
+      "Request indexing of the service pages"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 94,
+      "what_works": [
+        "15/15 pages indexed",
+        "Canonicals and redirects correct"
+      ],
+      "findings": [
+        {
+          "title": "Mobile menu label unreadable in light mode (fixed)",
+          "severity": "Medium",
+          "description": "rgb(17,24,39) text on rgb(23,28,39)",
+          "recommendation": "Done in the repo; goes live with the next deploy"
+        },
+        {
+          "title": "No analytics",
+          "severity": "Medium",
+          "description": "Form events are not recorded",
+          "recommendation": "Add analytics and connect the events"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 55,
+      "what_works": [
+        "Honest, plain copy"
+      ],
+      "findings": [
+        {
+          "title": "Short case studies",
+          "severity": "High",
+          "description": "238-308 words, no results shown",
+          "recommendation": "Add results as text; images stay"
+        },
+        {
+          "title": "Testimonials not shown",
+          "severity": "High",
+          "description": "Component is not used by any page",
+          "recommendation": "Add after the clients approve"
+        },
+        {
+          "title": "US buyer questions unanswered (fixed)",
+          "severity": "Medium",
+          "description": "No prices, time zone or payment details",
+          "recommendation": "Done in the repo; goes live with the next deploy"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 58,
+      "what_works": [
+        "Unique titles and descriptions"
+      ],
+      "findings": [
+        {
+          "title": "Service titles target Costa Rica (fixed)",
+          "severity": "High",
+          "description": "All four say 'Services in Costa Rica'",
+          "recommendation": "Done in the repo; goes live with the next deploy"
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 85,
+      "what_works": [
+        "Breadcrumbs pass in Search Console"
+      ],
+      "findings": [
+        {
+          "title": "Invalid dateModified on About (fixed)",
+          "severity": "Low",
+          "description": "Date lacks time and time zone",
+          "recommendation": "Done in the repo; goes live with the next deploy"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 95,
+      "what_works": [
+        "Lighthouse 99, LCP 1.0 s, CLS 0 (lab)"
+      ],
+      "findings": []
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 60,
+      "what_works": [
+        "AI crawlers allowed",
+        "llms.txt present"
+      ],
+      "findings": [
+        {
+          "title": "Few outside mentions or links",
+          "severity": "High",
+          "description": "Not in Common Crawl; three client links confirmed",
+          "recommendation": "Build directory profiles and client reviews"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 60,
+      "what_works": [
+        "WebP with responsive sizes"
+      ],
+      "findings": []
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Be ready for visitors",
+        "timeframe": "Week 1",
+        "items": [
+          "Deploy finished fixes, get testimonials approved, request indexing"
+        ]
+      },
+      {
+        "name": "Phase 2: Bring people in",
+        "timeframe": "Weeks 1-4",
+        "items": [
+          "Outreach, referrals, directory profiles"
+        ]
+      },
+      {
+        "name": "Phase 3: Proof and content",
+        "timeframe": "Weeks 2-12",
+        "items": [
+          "Case study results as text, translation, niche page"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring",
+        "timeframe": "Ongoing",
+        "items": [
+          "Replies, calls, US impressions"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "screenshots_dir": "screenshots/"
+  }
+}

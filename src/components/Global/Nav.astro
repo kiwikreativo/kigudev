@@ -35,6 +35,7 @@ const { render = true } = Astro.props;
           <a href="/#services">Services</a>
           <a href="/#work">Projects</a>
           <a href="/#about">About</a>
+          <a class="nav_mobile_cta" href="/#contact">Let’s talk</a>
           <div class="nav_mobile_theme" role="group" aria-label="Color theme">
             <button
               type="button"
@@ -247,7 +248,8 @@ const { render = true } = Astro.props;
     .nav_toggle {
       display: none;
     }
-    .nav_mobile_theme {
+    .nav_mobile_theme,
+    .nav_mobile_cta {
       display: none;
     }
     @media (width < 48rem) {
@@ -261,7 +263,7 @@ const { render = true } = Astro.props;
         min-height: 3rem;
         border-radius: 100vw;
         padding-inline: 1rem;
-        color: var(--text);
+        color: #f4f7f8;
       }
       .nav_menu {
         position: absolute;
@@ -293,6 +295,9 @@ const { render = true } = Astro.props;
           700 2rem/1 var(--font-barlow),
           sans-serif;
         text-transform: uppercase;
+      }
+      .nav_mobile_cta {
+        display: block;
       }
       .nav_mobile_theme {
         display: flex;

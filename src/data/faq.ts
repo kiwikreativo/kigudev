@@ -18,7 +18,7 @@ export const faqs: Faq[] = [
   {
     question: "How long does a website usually take?",
     answer:
-      "Timelines depend on the size and complexity of the project. A focused landing page can often be completed faster, while a larger website with multiple pages, custom interactions, or content management will require more time. After reviewing the requirements, I provide a clear estimated timeline before development begins.",
+      "Timelines depend on the size and complexity of the project. As a guide, a landing page takes about 3 weeks and a larger website takes 4 to 6 weeks. After reviewing the requirements, I provide a clear estimated timeline before development begins.",
   },
   {
     question: "Can you redesign or improve an existing website?",
@@ -34,6 +34,21 @@ export const faqs: Faq[] = [
     question: "Do you provide SEO optimization?",
     answer:
       "Yes. I can implement essential technical and on-page SEO foundations such as semantic structure, metadata, page titles, descriptions, performance improvements, responsive behavior, accessibility considerations, and search-friendly page organization.",
+  },
+  {
+    question: "How much does a website cost?",
+    answer:
+      "It depends on the number of pages, the features, and how much content is ready. After reviewing your project, I send a fixed quote before any work begins.",
+  },
+  {
+    question: "Do you work with clients in the United States?",
+    answer:
+      "Yes. I work remotely with US clients, in English or Spanish. I'm available weekdays from 9am to 5pm Costa Rica time, which matches US Central time in winter and is one hour behind it in summer.",
+  },
+  {
+    question: "How do payments work for US clients?",
+    answer:
+      "Invoices are in US dollars. You pay 50% before work starts and the remaining 50% before launch.",
   },
   {
     question: "How do we start a project?",

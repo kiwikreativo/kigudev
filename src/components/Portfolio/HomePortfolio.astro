@@ -22,7 +22,7 @@ import { processSteps } from "@/data/process.ts";
         variant="inherit"
         id="hero-title"
         class="editorial-hero_title"
-        ><span class="sr-only">Web designer and front-end developer in Costa Rica. </span>Useful digital<br /><em>experiences.</em></Heading
+        ><span class="sr-only">Web designer and front-end developer in Costa Rica. </span>Useful digital <br /><em>experiences.</em></Heading
       >
       <div class="editorial-hero_bottom">
         <p>
@@ -249,25 +249,8 @@ import { processSteps } from "@/data/process.ts";
           </select>
           <p class="editorial-hint" id="preferred-language-help">We'll use your preference when following up about your project.</p>
         </div>
-        <div class="editorial-consent wide">
-          <label for="privacy-consent"
-            ><input
-              id="privacy-consent"
-              name="privacyConsent"
-              type="checkbox"
-              value="accepted"
-              required
-              aria-describedby="privacy-consent-error"
-            /><span
-              >I have read the <a
-                href="/privacy-policy/"
-                target="_blank"
-                rel="noopener noreferrer">Privacy Policy</a
-              > and consent to the processing and international transfer of my information
-              so Kiguidev can respond to my inquiry.</span
-            ></label
-          ><span id="privacy-consent-error"></span>
-        </div>
+        <input type="hidden" name="privacyConsent" value="accepted" />
+        <p class="editorial-privacy">By submitting this form, you accept the <a href="/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>, including the international processing of your information.</p>
         </div>
         <div class="editorial-step-actions wide"><button class="editorial-step-back" type="button" data-back hidden>Back</button><button class="editorial-submit" type="button" data-next>Continue</button><button class="editorial-submit" type="submit" data-submit hidden>Send inquiry</button></div>
         <p class="editorial-error wide" data-error role="alert"></p>
@@ -895,7 +878,6 @@ import { processSteps } from "@/data/process.ts";
       gap: 0.45rem;
     }
     .editorial-field.wide,
-    .editorial-consent.wide,
     .editorial-step-actions.wide,
     .editorial-error.wide,
     .editorial-success.wide,
@@ -921,26 +903,18 @@ import { processSteps } from "@/data/process.ts";
     .editorial-field textarea {
       resize: vertical;
     }
-    .editorial-field > span,
-    .editorial-consent > span {
+    .editorial-field > span {
       min-height: 1em;
       color: #ffe2de;
       font-size: 0.72rem;
     }
-    .editorial-consent label {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      align-items: start;
-      gap: 0.75rem;
+    .editorial-privacy {
       font-size: 0.78rem;
       line-height: 1.45;
     }
-    .editorial-consent input {
-      margin-top: 0.15rem;
-      accent-color: #071722;
-    }
-    .editorial-consent a {
+    .editorial-privacy a {
       color: inherit;
+      text-decoration: underline;
     }
     .editorial-submit:disabled {
       opacity: 0.55;

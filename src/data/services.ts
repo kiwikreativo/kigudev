@@ -8,6 +8,8 @@ export interface Service {
   slug: string;
   number: string;
   title: string;
+  /** Search-result and browser-tab title. The site name is appended. */
+  seoTitle: string;
   titleLines: string[];
   homepageCopy: string;
   homepageDetail: string;
@@ -28,6 +30,7 @@ export const services: Service[] = [
     slug: "web-redesign",
     number: "01",
     title: "Web Redesign",
+    seoTitle: "Website Redesign Services for Small Businesses",
     titleLines: ["WEB", "REDESIGN"],
     homepageCopy:
       "Outdated websites redesigned into modern, responsive experiences built around real users and business goals.",
@@ -68,6 +71,7 @@ export const services: Service[] = [
     slug: "web-development",
     number: "02",
     title: "Web Development",
+    seoTitle: "Web Development Services for Small Businesses",
     titleLines: ["Web", "Development"],
     homepageCopy:
       "Responsive, polished websites built to turn approved designs into reliable digital experiences.",
@@ -107,9 +111,10 @@ export const services: Service[] = [
     slug: "mobile-enhancement",
     number: "03",
     title: "Mobile Enhancement",
+    seoTitle: "Mobile Enhancement: Mobile-Friendly Website Fixes",
     titleLines: ["Mobile", "Enhancement"],
     homepageCopy:
-      "Improving layouts and interactions so websites remain clear, usable, and comfortable on smaller screens.",
+      "Mobile-friendly website fixes that keep layouts and interactions clear, usable, and comfortable on smaller screens.",
     homepageDetail: "Responsive redesign · usability · accessibility",
     paragraphs: [
       "A lot of sites are designed for desktop first, and mobile becomes an afterthought — a shrunk-down version of the same layout that's hard to tap and slow to load. This service fixes that.",
@@ -135,7 +140,7 @@ export const services: Service[] = [
       { question: "Is accessibility included?", answer: "Accessibility checks for contrast, focus, keyboard use, touch targets, semantic structure, and screen-reader context are included in the improvement pass." },
     ],
     seoDescription:
-      "Improve existing websites for mobile with responsive redesign, usability fixes, accessibility improvements, and cross-device testing.",
+      "Mobile-friendly website fixes for existing sites: responsive redesign, usability and accessibility improvements, and cross-device testing.",
     image: mobileEnhancementImage,
     imageAlt:
       "Smartphone displaying a mobile interface on a clean dark surface",
@@ -147,6 +152,7 @@ export const services: Service[] = [
     slug: "seo",
     number: "04",
     title: "SEO",
+    seoTitle: "Technical SEO Services for Small Businesses",
     titleLines: ["SEO"],
     homepageCopy:
       "Building a stronger technical and content foundation so search engines and users can better understand the site.",

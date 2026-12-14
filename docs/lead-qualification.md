@@ -6,12 +6,12 @@ The homepage contact section now presents a six-step project inquiry, retaining 
 
 ## User journey and questions
 
-1. Service: Website Development, Website Redesign, Local SEO & Geographic SEO, Mobile Enhacement, or Other / Not Sure Yet. Options are defined once in `src/utils/leadValidation.ts`; older SEO & Search Visibility and UI/UX Design submissions remain accepted.
+1. Service: Website Development, Website Redesign, Local SEO & Geographic SEO, Mobile Enhancement, or Other / Not Sure Yet. Options are defined once in `src/utils/leadValidation.ts`; older SEO & Search Visibility, UI/UX Design and misspelled "Mobile Enhacement" submissions remain accepted.
 2. Project description: 20–3,000 characters.
 3. Budget: Under $500, $500–$1,500, $1,500–$3,000, Over $3,000, or Not sure yet.
 4. Timeline: As soon as possible, Within a month, Within three months, or Just exploring.
 5. Decision: decision-maker, team, or approval required.
-6. Name, email, optional company and website, preferred communication language (English by default or Español), and required consent linked to `/privacy-policy`.
+6. Name, email, optional company and website, preferred communication language (English by default or Español), and a notice that submitting accepts the linked `/privacy-policy` (sent as a hidden `privacyConsent` field).
 
 Back/Continue preserve browser form values. Native validity checks, focus, disabled-submit state, status announcements, and a honeypot are used. The post-submit Calendly link appears for high-priority submissions only. Calendly owns availability, calendar sync, and Google Meet creation. The form submits `preferredLanguage` for personal follow-up; the admin template's `LANGUAGE` variable displays English or Spanish. Automated confirmations always use the English template. The existing hidden `language=en` field remains independent; legacy requests without `preferredLanguage` fall back to their valid `language`, then English. Explicit invalid preferences are rejected by shared browser/server validation.
 

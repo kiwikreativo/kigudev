@@ -5,7 +5,7 @@ import { SITE_AUTHOR, SITE_URL } from "@/consts.ts";
 import { breadcrumbSchema, entityIds, entityNodes } from "@/utils/structuredData.ts";
 
 const canonical = `${SITE_URL}/about/`;
-const updated = "2026-11-25";
+const updated = "2026-11-25T10:32:04-06:00";
 const structuredData = { "@context": "https://schema.org", "@graph": [
   { "@type": "ProfilePage", "@id": `${canonical}#webpage`, url: canonical, name: `About ${SITE_AUTHOR}`, dateModified: updated, mainEntity: { "@id": entityIds.person }, isPartOf: { "@id": entityIds.website } },
   ...entityNodes,

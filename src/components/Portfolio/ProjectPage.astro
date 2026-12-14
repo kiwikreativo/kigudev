@@ -46,7 +46,7 @@ const hasCapabilities = project.services.length > 0;
               class="project-page_title"
             >
               {project.titleLines.map((line) => (
-                <span>{line}</span>
+                <span>{`${line} `}</span>
               ))}
             </Heading>
           </div>
@@ -291,7 +291,7 @@ const hasCapabilities = project.services.length > 0;
                 class="project-page_next-title"
               >
                 {nextProject.titleLines.map((line) => (
-                  <span>{line}</span>
+                  <span>{`${line} `}</span>
                 ))}
               </Heading>
             </div>

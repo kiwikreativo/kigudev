@@ -25,17 +25,17 @@ try {
     const result = await submitLead(new Request("https://example.test/.netlify/functions/submit-lead", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }));
     await route.fulfill({ status: result.status, headers: Object.fromEntries(result.headers), body: await result.text() });
   });
-  const complete = async (service, preferredLanguage = "en") => {
+  const complete = async (service, preferredLanguage = "en", { budget = "Over $3,000", timeline = "Within a month", decision = "I am the decision-maker" } = {}) => {
     await page.locator("#service").selectOption(service);
     await page.locator("[data-next]").click();
     await page.locator("#description").fill("Synthetic browser inquiry to verify form reliability.");
     assert.equal(await page.locator(".character-count").textContent(), "53");
     await page.locator("[data-next]").click();
-    await page.locator("#budget").selectOption("Over $3,000");
+    await page.locator("#budget").selectOption(budget);
     await page.locator("[data-next]").click();
-    await page.locator("#timeline").selectOption("Within a month");
+    await page.locator("#timeline").selectOption(timeline);
     await page.locator("[data-next]").click();
-    await page.locator("#decision").selectOption("I am the decision-maker");
+    await page.locator("#decision").selectOption(decision);
     await page.locator("[data-next]").click();
     await page.locator("#full-name").fill("Synthetic Browser");
     await page.locator("#email").fill("browser@example.test");
@@ -62,6 +62,14 @@ try {
     assert.equal(await page.locator("[data-confirmation-reminder]").isVisible(), true);
     console.log(JSON.stringify({ width, service, preferredLanguage, result: "success", reminderVisible: true, doubleSubmitRequests: backendCalls - before }));
   }
+  for (const [budget, visible] of [["$500–$1,500", false], ["$1,500–$3,000", true], ["Over $3,000", true]]) {
+    await page.goto(localUrl.href);
+    await complete("Other / Not Sure Yet", "en", { budget, timeline: "Just exploring", decision: "I need approval from someone else" });
+    await page.locator("[data-submit]").click();
+    await page.locator("[data-success]").waitFor({ state: "visible" });
+    assert.equal(await page.locator("[data-booking]").isVisible(), visible, budget);
+  }
+  console.log("Booking block shows for budgets from $1,500 even when the lead is not high priority");
   await page.goto(localUrl.href);
   confirmationFailure = true;
   await complete("Mobile Enhancement", "es");

@@ -24,7 +24,8 @@ Live at **[kiguidev.me](https://kiguidev.me)**.
 The contact form is a multi-step lead qualification flow. It submits to a
 Netlify function that validates the inquiry, scores it, and sends an admin
 notification and a client confirmation email through Resend. High-priority
-leads are offered a Calendly link to book a call.
+leads, and any lead with a budget of $1,500 or more, are offered a Cal.com link
+to book a call.
 
 ## Stack
 

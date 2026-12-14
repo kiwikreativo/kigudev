@@ -3,6 +3,14 @@
   publish = "dist"
 functions = "netlify/functions"
 
+# Astro backgrounds itself when it detects an AI agent's terminal, which makes
+# `netlify dev` shut down. This variable skips that detection; the separate port
+# and --ignore-lock let it run beside a plain `astro dev`.
+[dev]
+  command = "ASTRO_DEV_BACKGROUND=1 npx astro dev --port 4322 --ignore-lock"
+  targetPort = 4322
+  port = 8888
+
 [[headers]]
   for = "/*"
   [headers.values]

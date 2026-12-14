@@ -39,7 +39,7 @@ const { render = true, service, otherServices } = Astro.props;
               class="service-page_title"
             >
               {service.titleLines.map((line) => (
-                <span>{line}</span>
+                <span>{`${line} `}</span>
               ))}
             </Heading>
           </div>

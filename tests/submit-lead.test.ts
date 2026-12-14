@@ -103,10 +103,21 @@ test("accepts the current SEO and mobile options with finite template scores", a
     if ("SCORE" in variables) scores.push(variables.SCORE);
     return new Response("{}", { status: 200 });
   };
-  for (const service of ["Local SEO & Geographic SEO", "Mobile Enhacement"]) {
+  for (const service of ["Local SEO & Geographic SEO", "Mobile Enhancement"]) {
     assert.equal((await invoke({ ...lead(), service })).status, 200, service);
   }
   assert.deepEqual(scores, ["95", "95"]);
+});
+
+test("still accepts the old mobile spelling from tabs opened before the rename", async () => {
+  configure();
+  let score: string | undefined;
+  globalThis.fetch = async (_input, init) => {
+    score ??= JSON.parse(String(init?.body)).template.variables.SCORE;
+    return new Response("{}", { status: 200 });
+  };
+  assert.equal((await invoke({ ...lead(), service: "Mobile Enhacement" })).status, 200);
+  assert.equal(score, "95");
 });
 
 test("does not return success when the admin notification is rejected", async () => {
